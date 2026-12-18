@@ -1,0 +1,9 @@
+La conversación se encuentra en el PDF con nombre : conversación_con_geminis_pro_neon_2410809
+Un poco lo que confirme es la rapidez de c++ frente a python
+Que existe algo llamado Link-Cut-Tree (LCT), el cual aunque no se use en programación competitiva
+si le veo más uso en el ambito practico de la ingeniería de software, ya que justamente las cosas 
+son dinámicas, y se necesitan responder cosas en línea, también aprendi uno que otro truco de 
+implementación que hace la IA que se haga ligeramente más rapido el codigo, o se ahorre lineas del mismo.
+
+Feliz navidad y fue un gusto haber visto esta materia :D 
+Miguel Vanegas 24-10809
